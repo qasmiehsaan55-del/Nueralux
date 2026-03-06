@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>NUERALUX</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+</head>
+<body>
+     <header>
+    <nav class="glass-nav">
+        <a href="index.html" class="logo">NEURALUX<span>.</span></a>
+        
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="nav-links" id="nav-links">
+            <a href="index.html" class="nav-item">Home</a>
+            <a href="about.html" class="nav-item">About</a>
+            <a href="blog.html" class="nav-item">Blog</a>
+            <a href="pricing.html" class="nav-item">Pricing</a>
+            <a href="support.html" class="nav-item">Support</a>
+            
+            <div class="nav-dropdown">
+                <a href="#" class="nav-item dropdown-trigger">Pages ▾</a>
+                <div class="dropdown-content">
+                    <a href="aimodels.html">AI Models</a>
+                    <a href="database.html">Database</a>
+                    <a href="analytics.html">Analytics</a>
+                    <a href="customdata.html">Custom Data</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-auth">
+            <a href="login.html">Login</a>
+<a href="signup.html" class="btn-launch">Sign Up</a>
+        </div>
+    </nav>
+</header>
+<section class="db-vault-header">
+    <div class="db-vault-container">
+        <div class="db-vault-title">
+            <h1 class="font-baloo">NEURALUX_DATA_VAULT</h1>
+            <p>Real-time encrypted storage & node monitoring system.</p>
+        </div>
+
+        <div class="db-stats-grid">
+            <div class="db-stat-card">
+                <div class="db-stat-icon">📊</div>
+                <div class="db-stat-info">
+                    <span class="db-stat-label">TOTAL_RECORDS</span>
+                    <h3 class="db-stat-value">1.28M+</h3>
+                </div>
+                <div class="db-stat-progress"><div class="db-bar" style="width: 85%;"></div></div>
+            </div>
+
+            <div class="db-stat-card highlight-purple">
+                <div class="db-stat-icon">⚡</div>
+                <div class="db-stat-info">
+                    <span class="db-stat-label">SYNC_VELOCITY</span>
+                    <h3 class="db-stat-value">450ms</h3>
+                </div>
+                <div class="db-stat-progress"><div class="db-bar" style="width: 60%;"></div></div>
+            </div>
+
+            <div class="db-stat-card">
+                <div class="db-stat-icon">🛡️</div>
+                <div class="db-stat-info">
+                    <span class="db-stat-label">VAULT_HEALTH</span>
+                    <h3 class="db-stat-value">99.9%</h3>
+                </div>
+                <div class="db-stat-progress"><div class="db-bar-green" style="width: 99%;"></div></div>
+            </div>
+
+            <div class="db-stat-card">
+                <div class="db-stat-icon">💾</div>
+                <div class="db-stat-info">
+                    <span class="db-stat-label">STORAGE_USED</span>
+                    <h3 class="db-stat-value">42.5 GB</h3>
+                </div>
+                <div class="db-stat-progress"><div class="db-bar" style="width: 45%;"></div></div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="db-explorer-sec">
+    <div class="db-explorer-container">
+        <div class="db-search-wrapper">
+            <div class="db-search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="dbSearchInput" placeholder="QUERY_DATABASE_NODE..." class="font-baloo">
+            </div>
+            <div class="db-filter-group">
+                <button class="filter-btn active" data-filter="all">ALL_MODELS</button>
+                <button class="filter-btn" data-filter="vector">VECTOR_DATA</button>
+                <button class="filter-btn" data-filter="logs">SYSTEM_LOGS</button>
+            </div>
+        </div>
+
+        <div class="db-data-grid" id="dbDataGrid">
+            <div class="db-grid-row header">
+                <div class="cell">ENTRY_ID</div>
+                <div class="cell">MODEL_TAG</div>
+                <div class="cell">DATA_LOAD</div>
+                <div class="cell">ENCRYPTION</div>
+                <div class="cell">ACTION</div>
+            </div>
+
+            <div class="db-grid-row" data-category="vector">
+                <div class="cell id-text">#NX-001</div>
+                <div class="cell"><span class="tag-vision">VISION_V4</span></div>
+                <div class="cell">1.2 GB</div>
+                <div class="cell"><span class="status-locked">AES_256</span></div>
+                <div class="cell"><button class="db-action-btn">ACCESS</button></div>
+            </div>
+
+            <div class="db-grid-row" data-category="logs">
+                <div class="cell id-text">#NX-002</div>
+                <div class="cell"><span class="tag-nlp">NEURAL_LIT</span></div>
+                <div class="cell">850 MB</div>
+                <div class="cell"><span class="status-locked">SHA_512</span></div>
+                <div class="cell"><button class="db-action-btn">ACCESS</button></div>
+            </div>
+
+            <div class="db-grid-row" data-category="vector">
+                <div class="cell id-text">#NX-003</div>
+                <div class="cell"><span class="tag-logic">QUANTUM_L</span></div>
+                <div class="cell">3.4 GB</div>
+                <div class="cell"><span class="status-locked">RSA_4096</span></div>
+                <div class="cell"><button class="db-action-btn">ACCESS</button></div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="db-nodes-sec">
+    <div class="db-nodes-container">
+        <div class="db-nodes-header">
+            <h2 class="font-baloo">EXTERNAL_NODE_CONNECTIVITY</h2>
+            <p>Active links to neural clusters and backup vaults.</p>
+        </div>
+
+        <div class="db-nodes-grid">
+            <div class="db-node-card">
+                <div class="node-status-pulse online"></div>
+                <div class="node-icon">☁️</div>
+                <div class="node-details">
+                    <h3>NEURAL_CLOUD_ALPHA</h3>
+                    <span>Status: <b class="text-green">STABLE</b></span>
+                    <p>Latency: 24ms</p>
+                </div>
+            </div>
+
+            <div class="db-node-card">
+                <div class="node-status-pulse online"></div>
+                <div class="node-icon">💾</div>
+                <div class="node-details">
+                    <h3>SECURE_BACKUP_VAULT</h3>
+                    <span>Status: <b class="text-green">SYNCED</b></span>
+                    <p>Last Sync: 2m ago</p>
+                </div>
+            </div>
+
+            <div class="db-node-card warning">
+                <div class="node-status-pulse standby"></div>
+                <div class="node-icon">🖥️</div>
+                <div class="node-details">
+                    <h3>LOCAL_EDGE_COMPUTE</h3>
+                    <span>Status: <b class="text-purple">STANDBY</b></span>
+                    <p>Region: Karachi_Node_01</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="db-system-footer">
+            <div class="scan-line-anim"></div>
+            <p>ALL SYSTEMS OPERATIONAL // ENCRYPTION KEY: 0x9821_4B_TR</p>
+        </div>
+    </div>
+</section>
+<footer class="nexus-footer">
+    <div class="footer-scanner"></div>
+
+    <div class="footer-container">
+        <div class="footer-grid">
+            
+            <div class="footer-brand-node">
+                <h2 class="footer-logo">NEURALUX<span>.</span></h2>
+                <p class="brand-mission">Decentralizing intelligence through edge-node architecture. Built for the architects of 2026.</p>
+                <div class="live-status">
+                    <span class="status-pulse"></span>
+                    <span class="status-text">SYSTEM_STATUS: OPERATIONAL</span>
+                </div>
+            </div>
+
+            <div class="footer-nav-node">
+                <h3 class="node-title">//_PROTOCOLS</h3>
+                <ul class="nav-links-footer">
+                <li><a href="index.html">/Home</a></li>
+                    <li><a href="about.html">/Neural_Core</a></li>
+                    <li><a href="pricing.html">/Access_Tiers</a></li>
+                    <li><a href="support.html">/Support</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-terminal-node">
+                <h3 class="node-title-footer">//_CONNECT</h3>
+                <div class="terminal-tags">
+                    <a href="#" class="t-tag">GIT/NEURALUX</a>
+                    <a href="#" class="t-tag">X/NUERALUX</a>
+                    <a href="#" class="t-tag">FB/NUERALUX</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom-bar">
+            <div class="copyright">© 2026 NEURALUX — ALL RIGHTS RESERVED</div>
+            <div class="encryption-tag">TEMPLATE MADE BY EHSAAN QASMI</div>
+        </div>
+    </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

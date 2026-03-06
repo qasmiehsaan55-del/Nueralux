@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>NUERALUX</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+</head>
+<body>
+     <header>
+    <nav class="glass-nav">
+        <a href="index.html" class="logo">NEURALUX<span>.</span></a>
+        
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="nav-links" id="nav-links">
+            <a href="index.html" class="nav-item">Home</a>
+            <a href="about.html" class="nav-item">About</a>
+            <a href="blog.html" class="nav-item">Blog</a>
+            <a href="pricing.html" class="nav-item">Pricing</a>
+            <a href="support.html" class="nav-item">Support</a>
+            
+            <div class="nav-dropdown">
+                <a href="#" class="nav-item dropdown-trigger">Pages ▾</a>
+                <div class="dropdown-content">
+                    <a href="aimodels.html">AI Models</a>
+                    <a href="database.html">Database</a>
+                    <a href="analytics.html">Analytics</a>
+                    <a href="customdata.html">Custom Data</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-auth">
+            <a href="login.html">Login</a>
+<a href="signup.html" class="btn-launch">Sign Up</a>
+        </div>
+    </nav>
+</header>
+<section class="custom-data-sec">
+    <div class="data-container">
+        <div class="data-header">
+            <h1 class="font-baloo">DATA_INJECTION_CHAMBER</h1>
+            <p>Upload your neural assets for custom model fine-tuning.</p>
+        </div>
+
+        <div class="upload-zone" id="dropZone">
+            <div class="upload-icon">📤</div>
+            <h2 class="font-baloo">DRAG_&_DROP_ASSETS</h2>
+            <p>Supported Formats: .JSON, .CSV, .PDF, .TXT (Max: 500MB)</p>
+<button class="select-btn" onclick="document.getElementById('fileInput').click()">BROWSE_FILES</button>
+<input type="file" id="fileInput" hidden onchange="handleFiles(this.files)">
+        </div>
+
+        <div class="injection-status">
+            <div class="status-info">
+                <span>INJECTING_NEURAL_PACKET...</span>
+                <span class="percent">45%</span>
+            </div>
+            <div class="progress-bar-bg">
+                <div class="progress-fill" style="width: 45%;"></div>
+            </div>
+        </div>
+    </div>
+</section>
+<div class="data-meta-grid">
+    <div class="meta-card">
+        <div class="meta-content">
+            <div class="meta-text">
+                <h4 class="font-baloo">NEURAL_ENCRYPTION</h4>
+                <p>Activate AES-256 bit end-to-end protection.</p>
+            </div>
+            <label class="cyber-switch">
+                <input type="checkbox" checked>
+                <span class="slider"></span>
+            </label>
+        </div>
+    </div>
+
+    <div class="meta-card">
+        <div class="meta-content column">
+            <div class="storage-header">
+                <h4 class="font-baloo">CLOUD_QUOTA</h4>
+                <span class="storage-text">2.4GB / 10GB</span>
+            </div>
+            <div class="storage-bar-bg">
+                <div class="storage-bar-fill" style="width: 24%;"></div>
+            </div>
+            <p class="storage-footer">Available Space: 7.6 GB</p>
+        </div>
+    </div>
+</div>
+<div class="data-sources-sec">
+    <h3 class="font-baloo">EXTERNAL_DATA_BRIDGES</h3>
+    <div class="sources-grid">
+        <div class="source-card">
+            <div class="source-icon">📂</div>
+            <div class="source-info">
+                <h4 class="font-baloo">GOOGLE_DRIVE</h4>
+                <p>Not Connected</p>
+            </div>
+            <button class="connect-btn">LINK</button>
+        </div>
+
+        <div class="source-card">
+            <div class="source-icon">🐙</div>
+            <div class="source-info">
+                <h4 class="font-baloo">GITHUB_REPO</h4>
+                <p>Not Connected</p>
+            </div>
+            <button class="connect-btn">LINK</button>
+        </div>
+
+        <div class="source-card">
+            <div class="source-icon">🗄️</div>
+            <div class="source-info">
+                <h4 class="font-baloo">SQL_DATABASE</h4>
+                <p>Not Connected</p>
+            </div>
+            <button class="connect-btn">LINK</button>
+        </div>
+    </div>
+</div>
+<footer class="nexus-footer">
+    <div class="footer-scanner"></div>
+
+    <div class="footer-container">
+        <div class="footer-grid">
+            
+            <div class="footer-brand-node">
+                <h2 class="footer-logo">NEURALUX<span>.</span></h2>
+                <p class="brand-mission">Decentralizing intelligence through edge-node architecture. Built for the architects of 2026.</p>
+                <div class="live-status">
+                    <span class="status-pulse"></span>
+                    <span class="status-text">SYSTEM_STATUS: OPERATIONAL</span>
+                </div>
+            </div>
+
+            <div class="footer-nav-node">
+                <h3 class="node-title">//_PROTOCOLS</h3>
+                <ul class="nav-links-footer">
+                    <li><a href="index.html">/Home</a></li>
+                    <li><a href="about.html">/Neural_Core</a></li>
+                    <li><a href="pricing.html">/Access_Tiers</a></li>
+                    <li><a href="support.html">/Support</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-terminal-node">
+                <h3 class="node-title-footer">//_CONNECT</h3>
+                <div class="terminal-tags">
+                    <a href="#" class="t-tag">GIT/NEURALUX</a>
+                    <a href="#" class="t-tag">X/NUERALUX</a>
+                    <a href="#" class="t-tag">FB/NUERALUX</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom-bar">
+            <div class="copyright">© 2026 NEURALUX — ALL RIGHTS RESERVED</div>
+            <div class="encryption-tag">TEMPLATE MADE BY EHSAAN QASMI</div>
+        </div>
+    </div>
+</footer>
+    <script src="app.js"></script>
+</body>
+</html>

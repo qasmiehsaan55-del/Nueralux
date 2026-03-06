@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NUERALUX|Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <nav class="glass-nav checkout-nav">
+        <a href="index.html" class="logo">NEURALUX<span>.</span></a>
+        
+        <div class="nav-minimal">
+            <a href="pricing.html" class="back-to-plans">
+                <span class="arrow">←</span> BACK_TO_PRICING
+            </a>
+        </div>
+
+        <div class="nav-security">
+            <span class="secure-tag">ENCRYPTED_SESSION</span>
+        </div>
+    </nav>
+</header>
+<section class="ch-wrapper">
+    <div class="ch-main-grid">
+        
+        <div class="ch-billing-section glass-effect">
+            <h2 class="ch-section-title">BILLING_INFORMATION</h2>
+            
+            <div class="ch-input-box">
+                <label>FULL_NAME</label>
+                <input type="text" placeholder="Enter your name" class="ax-input">
+            </div>
+
+            <div class="ch-input-box">
+                <label>EMAIL_ADDRESS</label>
+                <input type="email" placeholder="neural@example.com" class="ax-input">
+            </div>
+
+            <h2 class="ch-section-title" style="margin-top: 40px;">PAYMENT_METHOD</h2>
+            <div class="ch-card-input">
+                <div class="ch-input-box">
+                    <label>CARD_NUMBER</label>
+                    <input type="text" placeholder="0000 0000 0000 0000" class="ax-input">
+                </div>
+                <div class="ch-flex-row">
+                    <div class="ch-input-box">
+                        <label>EXPIRY_DATE</label>
+                        <input type="text" placeholder="MM/YY" class="ax-input">
+                    </div>
+                    <div class="ch-input-box">
+                        <label>CVV_CODE</label>
+                        <input type="password" placeholder="***" class="ax-input">
+                    </div>
+                </div>
+            </div>
+
+<a href="success.html" style="display: block; width: 100%; text-decoration: none;">
+    <button class="ch-final-btn" type="button">INITIALIZE_PAYMENT</button>
+</a>        </div>
+
+        <aside class="ch-summary-card glass-effect">
+            <h3 class="ch-summary-title">YOUR_ORDER</h3>
+            
+            <div class="ch-summary-row">
+                <span>SELECTED_PLAN</span>
+                <span class="highlight">CORE_PRO_v2</span>
+            </div>
+            
+            <div class="ch-summary-row">
+                <span>SUBTOTAL</span>
+                <span>$199.00</span>
+            </div>
+
+            <div class="ch-summary-row">
+                <span>NEURAL_TAX (5%)</span>
+                <span>$9.95</span>
+            </div>
+
+            <div class="ch-divider"></div>
+
+            <div class="ch-summary-row total">
+                <span>TOTAL_AMOUNT</span>
+                <span class="total-price">$208.95</span>
+            </div>
+
+            <div class="ch-promo-section">
+                <input type="text" placeholder="PROMO_CODE">
+                <button class="promo-btn">APPLY</button>
+            </div>
+        </aside>
+
+    </div>
+</section>
+<footer class="ch-footer">
+    <div class="ch-footer-content">
+        <div class="ch-footer-left">
+            <p>&copy; 2026 NEURALUX_SYSTEMS. ALL_RIGHTS_RESERVED.</p>
+        </div>
+        
+        <div class="ch-footer-center">
+            <div class="trust-icons">
+                <span>VISA</span>
+                <span>MASTERCARD</span>
+                <span>STRIPE</span>
+                <span>BITCOIN</span>
+            </div>
+        </div>
+
+        <div class="ch-footer-right">
+            <a href="#">PRIVACY_POLICY</a>
+            <a href="#">TERMS_OF_SERVICE</a>
+        </div>
+    </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

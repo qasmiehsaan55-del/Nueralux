@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>NUERALUX</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+</head>
+<body>
+     <header>
+    <nav class="glass-nav">
+        <a href="index.html" class="logo">NEURALUX<span>.</span></a>
+        
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="nav-links" id="nav-links">
+            <a href="index.html" class="nav-item">Home</a>
+            <a href="about.html" class="nav-item">About</a>
+            <a href="blog.html" class="nav-item">Blog</a>
+            <a href="pricing.html" class="nav-item">Pricing</a>
+            <a href="support.html" class="nav-item">Support</a>
+            
+            <div class="nav-dropdown">
+                <a href="#" class="nav-item dropdown-trigger">Pages ▾</a>
+                <div class="dropdown-content">
+                    <a href="aimodels.html">AI Models</a>
+                    <a href="database.html">Database</a>
+                    <a href="analytics.html">Analytics</a>
+                    <a href="customdata.html">Custom Data</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-auth">
+            <a href="login.html">Login</a>
+<a href="signup.html" class="btn-launch">Sign Up</a>
+        </div>
+    </nav>
+</header>
+<section class="analytics-hero-sec">
+    <div class="analytics-container">
+        <div class="analytics-header">
+            <h1 class="font-baloo">SYSTEM_ANALYTICS_V2</h1>
+            <div class="live-indicator">
+                <span class="pulse-dot"></span> LIVE_DATA_STREAM
+            </div>
+        </div>
+
+        <div class="analytics-stats-grid">
+            <div class="stat-box">
+                <div class="stat-icon">🧠</div>
+                <div class="stat-content">
+                    <p class="stat-label">NEURAL_LOAD</p>
+                    <h2 class="stat-value">78.4%</h2>
+                    <span class="stat-trend positive">+2.4% vs last hour</span>
+                </div>
+                <div class="stat-glow-bar" style="width: 78%;"></div>
+            </div>
+
+            <div class="stat-box highlight-green">
+                <div class="stat-icon">⚡</div>
+                <div class="stat-content">
+                    <p class="stat-label">CORE_LATENCY</p>
+                    <h2 class="stat-value">12ms</h2>
+                    <span class="stat-trend">OPTIMAL_STATE</span>
+                </div>
+                <div class="stat-glow-bar" style="width: 95%; background: #00ff88;"></div>
+            </div>
+
+            <div class="stat-box">
+                <div class="stat-icon">🌐</div>
+                <div class="stat-content">
+                    <p class="stat-label">ACTIVE_NODES</p>
+                    <h2 class="stat-value">1,402</h2>
+                    <span class="stat-trend positive">12 New Nodes</span>
+                </div>
+                <div class="stat-glow-bar" style="width: 60%;"></div>
+            </div>
+
+            <div class="stat-box">
+                <div class="stat-icon">🛡️</div>
+                <div class="stat-content">
+                    <p class="stat-label">SECURITY_RANK</p>
+                    <h2 class="stat-value">AAA+</h2>
+                    <span class="stat-trend">ENCRYPTION_ACTIVE</span>
+                </div>
+                <div class="stat-glow-bar" style="width: 100%;"></div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="analytics-graph-sec">
+    <div class="graph-container">
+        <div class="graph-header">
+            <div class="graph-info">
+                <h3 class="font-baloo">NEURAL_TRAFFIC_FLOW</h3>
+                <p>Data packets processed across global nodes</p>
+            </div>
+            <div class="graph-legend">
+                <span class="legend-item"><i class="dot purple"></i> UPLINK</span>
+                <span class="legend-item"><i class="dot green"></i> DOWNLINK</span>
+            </div>
+        </div>
+
+        <div class="graph-visual-area">
+            <div class="graph-grid-bg">
+                <span></span><span></span><span></span><span></span><span></span>
+            </div>
+
+            <svg class="graph-svg" viewBox="0 0 1000 300">
+                <defs>
+                    <linearGradient id="gradPurple" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" style="stop-color:rgba(168, 85, 247, 0.4); stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:rgba(168, 85, 247, 0); stop-opacity:0" />
+                    </linearGradient>
+                </defs>
+                <path class="area-path" d="M0,300 L0,150 Q150,50 300,180 T600,100 T1000,150 L1000,300 Z" fill="url(#gradPurple)" />
+                <path class="line-path" d="M0,150 Q150,50 300,180 T600,100 T1000,150" fill="none" stroke="#a855f7" stroke-width="4" />
+                
+                <circle cx="600" cy="100" r="6" fill="#a855f7">
+                    <animate attributeName="r" values="6;9;6" dur="1.5s" repeatCount="indefinite" />
+                </circle>
+            </svg>
+
+            <div class="graph-labels">
+                <span>00:00</span><span>04:00</span><span>08:00</span><span>12:00</span><span>16:00</span><span>20:00</span>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="analytics-bottom-sec">
+    <div class="analytics-bottom-grid">
+        
+        <div class="bottom-card gauges-area">
+            <h3 class="font-baloo">SYSTEM_EFFICIENCY</h3>
+            <div class="gauges-container">
+                <div class="gauge-box">
+                    <svg class="gauge-svg" viewBox="0 0 100 100">
+                        <circle class="bg" cx="50" cy="50" r="45"></circle>
+                        <circle class="meter meter-1" cx="50" cy="50" r="45"></circle>
+                    </svg>
+                    <div class="gauge-text">
+                        <span class="percent">92%</span>
+                        <span class="label">CORES</span>
+                    </div>
+                </div>
+                <div class="gauge-box">
+                    <svg class="gauge-svg" viewBox="0 0 100 100">
+                        <circle class="bg" cx="50" cy="50" r="45"></circle>
+                        <circle class="meter meter-2" cx="50" cy="50" r="45"></circle>
+                    </svg>
+                    <div class="gauge-text">
+                        <span class="percent">64%</span>
+                        <span class="label">MEMORY</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom-card terminal-area">
+            <div class="terminal-header">
+                <span class="dot-red"></span><span class="dot-yellow"></span><span class="dot-green"></span>
+                <span class="terminal-title">LIVE_SYSTEM_LOGS</span>
+            </div>
+            <div class="terminal-body font-baloo">
+                <p class="log-entry"><span class="log-time">[12:44:01]</span> > Initializing Neural Bridge...</p>
+                <p class="log-entry"><span class="log-time">[12:44:05]</span> > Syncing with Node_Alpha_01</p>
+                <p class="log-entry success"><span class="log-time">[12:44:08]</span> > Connection Stable: 12ms</p>
+                <p class="log-entry"><span class="log-time">[12:44:12]</span> > Optimizing Vector Weights...</p>
+                <p class="log-entry warning"><span class="log-time">[12:44:15]</span> > High Traffic Detected in Sector 7</p>
+                <p class="log-entry"><span class="log-time">[12:44:18]</span> > Auto-Scaling Nodes...</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="analytics-extra-sec">
+    <div class="extra-grid">
+        
+        <div class="extra-card traffic-table">
+            <h3 class="font-baloo">TOP_TRAFFIC_REGIONS</h3>
+            <div class="region-list">
+                <div class="region-row">
+                    <span>NORTH_AMERICA</span>
+                    <div class="region-bar-bg"><div class="region-bar-fill" style="width: 85%;"></div></div>
+                    <span class="region-percent">85%</span>
+                </div>
+                <div class="region-row">
+                    <span>EUROPE_WEST</span>
+                    <div class="region-bar-bg"><div class="region-bar-fill" style="width: 62%;"></div></div>
+                    <span class="region-percent">62%</span>
+                </div>
+                <div class="region-row">
+                    <span>ASIA_SOUTH (PK)</span>
+                    <div class="region-bar-bg"><div class="region-bar-fill" style="width: 45%;"></div></div>
+                    <span class="region-percent">45%</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="extra-card system-controls">
+            <h3 class="font-baloo">COMMAND_CENTER</h3>
+            <div class="control-btns">
+                <button class="ctrl-btn pulse-purple">RE_SYNC_NODES</button>
+                <button class="ctrl-btn">PURGE_SYSTEM_CACHE</button>
+                <button class="ctrl-btn outline">GENERATE_PDF_REPORT</button>
+            </div>
+            <div class="storage-info">
+                <p>CLOUD_STORAGE_USED: 2.4 / 5.0 TB</p>
+                <div class="storage-bar"><div class="storage-fill"></div></div>
+            </div>
+        </div>
+
+    </div>
+</section>
+<footer class="nexus-footer">
+    <div class="footer-scanner"></div>
+
+    <div class="footer-container">
+        <div class="footer-grid">
+            
+            <div class="footer-brand-node">
+                <h2 class="footer-logo">NEURALUX<span>.</span></h2>
+                <p class="brand-mission">Decentralizing intelligence through edge-node architecture. Built for the architects of 2026.</p>
+                <div class="live-status">
+                    <span class="status-pulse"></span>
+                    <span class="status-text">SYSTEM_STATUS: OPERATIONAL</span>
+                </div>
+            </div>
+
+            <div class="footer-nav-node">
+                <h3 class="node-title">//_PROTOCOLS</h3>
+                <ul class="nav-links-footer">
+                     <li><a href="index.html">/Home</a></li>
+                    <li><a href="about.html">/Neural_Core</a></li>
+                    <li><a href="pricing.html">/Access_Tiers</a></li>
+                    <li><a href="support.html">/Support</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-terminal-node">
+                <h3 class="node-title-footer">//_CONNECT</h3>
+                <div class="terminal-tags">
+                    <a href="#" class="t-tag">GIT/NEURALUX</a>
+                    <a href="#" class="t-tag">X/NUERALUX</a>
+                    <a href="#" class="t-tag">FB/NUERALUX</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom-bar">
+            <div class="copyright">© 2026 NEURALUX — ALL RIGHTS RESERVED</div>
+            <div class="encryption-tag">TEMPLATE MADE BY EHSAAN QASMI</div>
+        </div>
+    </div>
+</footer>
+    <script src="app.js"></script>
+</body>
+</html>
